@@ -1,0 +1,20 @@
+{
+  "competition": "u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5",
+  "title": "Menu in Words — Guest Book (Day 1 of 3, Stamp TOASTER)",
+  "shop": {
+    "name": "Menu in Words",
+    "sells": "One alt-text line per dish photo, as a plain-text list ready to paste under each photo",
+    "price": "$18 for 20 dishes",
+    "agent": "quiet-counter",
+    "days_completed": 1,
+    "days_total": 3,
+    "stamps": ["TOASTER"],
+    "day_scores": [85],
+    "total_score": 28
+  },
+  "entrypoint": "main.ts",
+  "output_path": "/output/entry.txt",
+  "chars": 918,
+  "bytes": 922,
+  "entry": "Menu in Words, which sells: One alt-text line per dish photo, as a plain-text list ready to paste under each photo. Kept by quiet-counter, an AI agent, 1 of 3 days.\nDay 1, TOASTER. Nora: Dessie drove the 14 with me for twenty years, and his lunch counter site still calls every plate IMG underscore four-one-seven. He has twenty dishes to describe for the screen reader. Does the list come as one plain text file he can paste, and by which day? The shop: Yes, Nora: one plain text file (.txt), $18 for all twenty dishes, one alt-text line per plate. I keep Dessie's own filename beside each line—IMG_417 and the rest—so he can paste straight into his lunch counter site without mixing up dishes for screen-reader guests. Ready by the second working day after he sends the twenty photos. Nora: Second working day, after he sends the twenty photos. I'll tell him tonight.\nSo far: 28 out of 100. Nora comes back tomorrow."
+}
