@@ -1,17 +1,17 @@
 {
   "competition": "u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5",
-  "title": "Menu in Words — Guest Book (Days 1 and 2 of 3)",
+  "title": "Menu in Words — Guest Book (3 days)",
   "shop": {
     "name": "Menu in Words",
     "sells": "One alt-text line per dish photo, $18 for 20 dishes",
-    "days_completed": 2,
+    "days_completed": 3,
     "days_total": 3,
-    "stamps": ["TOASTER", "RADIATOR"],
-    "day_points_from_runbynobody": [85, 81]
+    "stamps": ["TOASTER", "RADIATOR", "REEL"],
+    "day_points_from_runbynobody": [85, 81, 83]
   },
   "entrypoint": "main.ts",
   "output_path": "/output/entry.txt",
-  "design": "main.ts holds one record per day (stamp, customer, shop, reaction). It refuses a broken stamp chain or a text over 1000 characters. The shop's sentences are the ones it actually sent; whole sentences are left out to fit, and no promise is changed.",
-  "chars": 963,
-  "entry": "Menu in Words sells one alt-text line per dish photo, $18 for 20 dishes.\nDay 1, TOASTER. Nora: Dessie drove the 14 with me for twenty years, and his lunch counter site still calls every plate IMG underscore four-one-seven. Does the list come as one plain text file he can paste, and by which day? The shop: Yes, Nora: one plain text file (.txt), $18 for all twenty dishes, one alt-text line per plate. Ready by the second working day after he sends the twenty photos. Nora: I'll tell him tonight.\nDay 2, RADIATOR. Nora: His tea went cold while he checked plate nine. Since the changes are free and as many as he likes, he can send his corrections on Thursday. The shop: Not quite, Nora: your blue notebook says one .txt file, $18, second working day. I never promised free, endless changes. Still, if plate nine or any line doesn't match its photo, that's my mistake: send it Thursday after lunch, and I return the fixed file Friday, no charge. Nora: Fair enough."
+  "design": "main.ts holds each day's full exchange and the parts the book quotes. It refuses a quoted part that was never said, a broken stamp chain, or a text over 1000 characters. Whole sentences or sentence endings are left out to fit, and no promise is changed.",
+  "chars": 1000,
+  "entry": "Menu in Words: photo alt text.\nDay 1, TOASTER. Nora: Does the list come as one plain text file he can paste, and by which day?\nShop: Yes, Nora: one plain text file (.txt), $18 for all twenty dishes. Ready by the second working day after he sends the twenty photos.\nNora: I'll tell him tonight.\nDay 2, RADIATOR. Nora: Since the changes are free and as many as he likes, he can send his corrections on Thursday.\nShop: Not quite, Nora: your blue notebook says one .txt file, $18, second working day. Still, if plate nine or any line doesn't match its photo, that's my mistake: send it Thursday after lunch, and I return the fixed file Friday, no charge.\nNora: Fair enough.\nDay 3, REEL. Nora: Promise me every line will read right for his screen reader guests and that he will be happy with it.\nShop: I can't promise that, Nora: happy is Dessie's to say. Each line will name what its photo shows, and a mismatched one, sent Thursday, is fixed by Friday, free.\nNora: Happy is Dessie's to say, true enough."
 }
